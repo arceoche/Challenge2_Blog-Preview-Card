@@ -21,7 +21,7 @@ body{
 }
 
 .container{
-    max-width: 300px;
+    max-width: 340px;
     border: 1px solid;
     box-shadow: 6px 6px 0 black;
     border-radius: 20px;
@@ -39,10 +39,10 @@ body{
     padding: 20px 0;
 }
 .card-text p{
-    font-size: 13px; 
+    font-size: 16px; 
 }
 
-.card-text #article-type{
+.card-text .article-type{
     display: inline-block;
     background-color: var(--clr--yellow);
     border-radius: 4px;
@@ -50,13 +50,13 @@ body{
     font-weight: 800;
 }
 
-.card-text #article-date{
+.card-text .article-date{
     font-weight: 500;
     padding-top: 8px;
 }
 
 .card-text h1{
-    font-size: 19px;
+    font-size: 21px;
     font-weight: 800;
     padding-top: 10px;
     color: var(--clr-darker-gray);
@@ -68,10 +68,12 @@ body{
     cursor: pointer;
 }
 
-.card-text #article-description{
+.card-text .article-description{
     color: var(--clr--gray);
     padding-top: 10px;
     font-weight: 500 ;
+    line-height: 1.5;
+    font-size: 15px;
 }
 .card-author{
     display: flex;
@@ -79,7 +81,7 @@ body{
     gap: 10px; 
 }
 
-.card-author #avatar{
+.card-author .avatar{
     width: 30px;
 }
 
